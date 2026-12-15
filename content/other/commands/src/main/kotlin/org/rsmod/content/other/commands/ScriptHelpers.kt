@@ -19,3 +19,17 @@ internal fun ScriptContext.onCommand(
         init()
     }
 }
+
+internal fun ScriptContext.onOwnerCommand(
+    command: String,
+    desc: String,
+    cheat: Cheat.() -> Unit,
+    init: CheatHandlerBuilder.() -> Unit = {},
+) {
+    onCommand(command) {
+        this.modLevel = modlevels.owner
+        this.desc = desc
+        this.cheat(cheat)
+        init()
+    }
+}

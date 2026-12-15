@@ -8291,6 +8291,9 @@ examine = 'A valiant knight.'
 [[config]]
 npc = 'godwars_bandos_avatar'
 examine = 'A huge war chief.'
+attack_anim = 7018
+defend_anim = 7019
+death_anim = 7020
 
 [[config]]
 npc = 'godwars_sergeant_goblin1'
